@@ -1,0 +1,1 @@
+var e={src:`/_astro/110111-hoch.dXlhyTPt.avif`,width:1290,height:1600,format:`avif`};export{e as default};

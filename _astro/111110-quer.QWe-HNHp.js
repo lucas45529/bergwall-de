@@ -1,0 +1,1 @@
+var e={src:`/_astro/111110-quer.6UXA2LUv.avif`,width:1920,height:1080,format:`avif`};export{e as default};

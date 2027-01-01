@@ -1,0 +1,1 @@
+var e={src:`/_astro/100100-quer.BESytni8.avif`,width:1920,height:1080,format:`avif`};export{e as default};
